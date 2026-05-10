@@ -1,0 +1,8 @@
+Grim Codex Conversion 13.5 May 8th 10:48AM
+110f8842d7aa4f1a51603848ca09fe1765ed0b5f714f7985b1f5f7204e44fb2a
+
+Grim Codex Conversion 13.5 May 9th (IceCube corrections applied)
+72d2b4bc2f2cd127672589daa9f2de8823b164758c677eae9431821845ab2641
+
+Grim Codex Conversion 13.5 May 9th (IceCube 99.7% instances fully corrected)
+91b2d9d821bf367038644f43c43a87ebbb048acd66a77a99318e9d2ce072827f
